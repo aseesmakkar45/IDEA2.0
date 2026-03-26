@@ -1,0 +1,13 @@
+networkx
+torch
+scikit-learn
+fastapi
+uvicorn
+streamlit
+pandas
+node2vec
+python-dotenv
+requests
+pydantic
+xgboost
+joblib
